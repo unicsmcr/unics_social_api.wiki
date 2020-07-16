@@ -1,6 +1,8 @@
 ## Quick Start
 
 ### Prerequisites
+
+- Install [Git](https://git-scm.com/)
 - Install [Node.js v12 or v14](https://nodejs.org/)
 - Install Docker:
   - **Linux**: first install [the engine](https://docs.docker.com/engine/install/#server), then install [docker-compose](https://docs.docker.com/compose/install/)
@@ -8,6 +10,9 @@
   - **Mac** - install [Docker Desktop on Mac](https://docs.docker.com/docker-for-mac/install/)
 - Verify that the installations have succeeded. You should be able to run these commands and get similar output:
   ```
+  $ git --version
+  git version 2.17.1
+
   $ node --version
   v14.5.0
 
