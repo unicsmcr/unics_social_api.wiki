@@ -7,3 +7,4 @@ Here you will find many resources to support you through working with this proje
 **Pages you should *definitely* read before starting to write code:**
 
 - [Quick Start](./quick-start)
+- [Development Tools](./development-tools)
