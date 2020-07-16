@@ -1,4 +1,4 @@
-> **Previous page**: [Quick Start](./quick-start)
+> **« Previous page**: [Quick Start](./quick-start)
 
 -----
 
@@ -14,4 +14,4 @@ The following tools are recommended for working with this project:
 
 -----
 
-> **Next page**: [Working with the repo](./repo-overview)
+> **» Next page**: [Working with the repo](./repo-overview)
