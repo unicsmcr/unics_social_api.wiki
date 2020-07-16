@@ -4,3 +4,4 @@
 3. [**Repo Overview**](./repo-overview)
 4. [**Tech Stack**](./tech-stack)
 5. [**Project Structure**](./project-structure)
+6. [**Testing**](./testing)
