@@ -9,6 +9,7 @@
   - **Windows**: install [Docker Desktop on Windows](https://docs.docker.com/docker-for-windows/install/) and [Make for Windows](http://gnuwin32.sourceforge.net/packages/make.htm)
   - **Mac** - install [Docker Desktop on Mac](https://docs.docker.com/docker-for-mac/install/)
 - Verify that the installations have succeeded. You should be able to run these commands and get similar output:
+
   ```
   $ git --version
   git version 2.17.1
@@ -29,7 +30,9 @@
   $ docker-compose --version
   docker-compose version 1.25.5, build 8a1c60f6
   ```
+
 - Clone the repo, and install the Node.js dependencies of this project:
+
   ```bash
   $ git clone git@github.com:unicsmcr/unics_social_api.git
   # or you can clone with HTTPS
@@ -52,23 +55,27 @@
 ### Running
 
 - Launch the PostgreSQL database and its admin tool:
+
   ```bash
   $ docker-compose up -d
   # The -d flag means detached, so that the Docker process does not block your terminal.
   ```
 
 - Launch UniCS Social Server!
+
   ```bash
   $ npm run build && node dist/app
   # Whenever you make changes, you will need to re-run this command.
   ```
 
 - After you've made changes, you can run tests to ensure that nothing broke and the coverage is still high!
+
   ```
   $ npm test
   ```
 
 - You can shutdown the database and its admin tool once you're done:
+
   ```
   $ docker-compose down
   ```
