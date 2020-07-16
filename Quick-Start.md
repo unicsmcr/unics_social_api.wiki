@@ -87,3 +87,7 @@ Once your database and admin tool are active (see previous step, `docker-compose
   ![Add Server -> Connection](https://i.imgur.com/VfiwgZR.png)
 
 5. That's it! The tool is now set up!
+
+-----
+
+> **Next page:** [Development Tools](./development-tools)
