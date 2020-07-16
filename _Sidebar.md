@@ -2,3 +2,5 @@
 1. [Quick Start](./quick-start)
 2. [Development Tools](./development-tools)
 3. [Repo Overview](./repo-overview)
+4. [Tech Stack](./tech-stack)
+5. [Project Structure](./project-structure)
