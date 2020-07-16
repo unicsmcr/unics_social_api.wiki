@@ -67,3 +67,22 @@
   ```
   $ docker-compose down
   ```
+
+-----
+
+### Accessing the database admin tool for the first time
+
+Once your database and admin tool are active (see previous step, `docker-compose up -d`), you can connect to the admin tool to interact with the database with a friendly GUI.
+
+1. Visit `http://localhost:5050` in your Internet browser of choice.
+
+2. You should be greeted with a login screen. Assuming you **haven't** changed the related `.env` variables, the email should be `admin@admin.com` and password should be `password` (secure!)
+  ![DB Admin Login Page](https://i.imgur.com/5XtHAXC.png)
+
+3. Time to connect the server to the admin tool! Click on `Add New Server` under "Quick Links"
+
+4. A pop-up window should open, fill it in with the following details and **click Save** (again, if you have changed the `.env` variables, make changes where appropriate):
+  ![Add Server -> General](https://i.imgur.com/vLzWFKM.png)
+  ![Add Server -> Connection](https://i.imgur.com/VfiwgZR.png)
+
+5. That's it! The tool is now set up!
