@@ -1,4 +1,4 @@
-## Getting Started
+## Quick Start
 
 ### Prerequisites
 - Install [Node.js v12 or v14](https://nodejs.org/)
