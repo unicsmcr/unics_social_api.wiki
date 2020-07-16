@@ -11,3 +11,4 @@ Here you will find many resources to support you through working with this proje
 - [Repo Overview](./repo-overview)
 - [Tech Stack](./tech-stack)
 - [Project Structure](./project-structure)
+- [Testing](./testing)
