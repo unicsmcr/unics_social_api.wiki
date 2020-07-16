@@ -12,4 +12,4 @@ The following tools are recommended for working with this project:
 
 -----
 
-> **Next page**: [Productivity](./repo-overview)
+> **Next page**: [Working with the repo](./repo-overview)
