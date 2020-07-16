@@ -90,4 +90,4 @@ Once your database and admin tool are active (see previous step, `docker-compose
 
 -----
 
-> **Next page:** [Development Tools](./development-tools)
+> **» Next page:** [Development Tools](./development-tools)
