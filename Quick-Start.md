@@ -82,6 +82,7 @@ Once your database and admin tool are active (see previous step, `docker-compose
 3. Time to connect the server to the admin tool! Click on `Add New Server` under "Quick Links"
 
 4. A pop-up window should open, fill it in with the following details and **click Save** (again, if you have changed the `.env` variables, make changes where appropriate):
+
   ![Add Server -> General](https://i.imgur.com/vLzWFKM.png)
   ![Add Server -> Connection](https://i.imgur.com/VfiwgZR.png)
 
