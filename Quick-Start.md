@@ -55,6 +55,8 @@ The email service is responsible for sending emails to users, e.g. email address
 
 Instead of actually sending out emails, you can set up the mock email service. This will create a directory called `emails`, and create files containing emails that were meant to be sent. This is the easiest method, and requires setting `MOCK_EMAIL_SERVICE=true` in your .env file and that's it!
 
+Once you no longer need an email, you can either delete the file itself or the emails folder - it won't break anything.
+
 ##### 2) Create a SendGrid API key
 
 If you'd like to actually receive the emails, you'll need to [create a SendGrid API key](https://sendgrid.com/) and go through [Single Sender Verification](https://sendgrid.com/docs/ui/sending-email/sender-verification/) for an email you have access to. You then need to set this email address and the SendGrid API key in the `.env` file (`SENDGRID_FROM_EMAIL` and `SENDGRID_TOKEN` respectively.) You should also set `MOCK_EMAIL_SERVICE=false` to disable the mock email service.
