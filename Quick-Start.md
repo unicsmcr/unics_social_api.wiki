@@ -114,4 +114,12 @@ Once your database and admin tool are active (see previous step, `docker-compose
 
 -----
 
+### Finding data in the database
+
+1. Open the admin tool as described above and login.
+
+2. Navigate the tool as shown below. You can right click on a table and click **View/Edit data** to view the data in a table.
+
+   ![Tree](https://i.imgur.com/vgVQ8uM.png)
+
 > **» Next page:** [Development Tools](./development-tools)
