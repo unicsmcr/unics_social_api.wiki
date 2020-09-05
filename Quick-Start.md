@@ -76,7 +76,7 @@ This is due to security reasons on SendGrid's side which disallow you from using
 - Launch UniCS Social Server!
 
   ```bash
-  $ npm run build && node dist/app
+  $ npm start
   # Whenever you make changes, you will need to re-run this command.
   ```
 
